@@ -8,3 +8,5 @@ MIM Tools is a collection of PowerShell cmdlets and scripts for aiding in deploy
 # Cmdlets
 
 ## MIM Portal Cmdlets
+Collection of cmdlets for installing and operation the MIM Portal component
+[MIM Portal Cmdlets](https://github.com/JefTek/MIMTools/wiki/MIM-Portal-Cmdlets)
